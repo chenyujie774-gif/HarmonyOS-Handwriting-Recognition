@@ -1,0 +1,24 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "手写汉字识别"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "手写汉字识别入口"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "汉字识别"
+    },
+    {
+      "name": "permission_camera_reason",
+      "value": "用于拍摄手写汉字图片进行识别"
+    },
+    {
+      "name": "permission_read_media_reason",
+      "value": "用于从相册选择手写汉字图片进行识别"
+    }
+  ]
+}

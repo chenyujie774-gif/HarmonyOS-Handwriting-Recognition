@@ -1,0 +1,18 @@
+{
+  "image_size": 64,
+  "content_size": 56,
+  "background_value": 0,
+  "foreground_value": 255,
+  "crop_threshold": 245,
+  "interpolation": "LANCZOS",
+  "input_color": "grayscale",
+  "stored_polarity": "white_strokes_on_black_background",
+  "scale": "uint8 [0,255] -> float32 [0,1]",
+  "normalize_mean": 0.07463498751899353,
+  "normalize_std": 0.17086349011941812,
+  "tensor_shape": [
+    1,
+    64,
+    64
+  ]
+}
